@@ -1,0 +1,62 @@
+# router: intent links_ready found_first found_fallback -> route_used found fell_back
+router	rules	1	1	1	RULES	1	0
+router	rules	1	1	0	RULES	1	0
+router	rules	1	0	1	SEARCH	1	1
+router	rules	1	0	0	SEARCH	0	1
+router	rules	0	1	1	RULES	1	0
+router	rules	0	1	0	RULES	1	0
+router	rules	0	0	1	SEARCH	1	1
+router	rules	0	0	0	SEARCH	0	1
+router	fact	1	1	1	SEARCH	1	0
+router	fact	1	1	0	SEARCH	1	0
+router	fact	1	0	1	SEARCH	0	0
+router	fact	1	0	0	SEARCH	0	0
+router	fact	0	1	1	SEARCH	1	0
+router	fact	0	1	0	SEARCH	1	0
+router	fact	0	0	1	SEARCH	0	0
+router	fact	0	0	0	SEARCH	0	0
+router	multi_hop	1	1	1	WALK	1	0
+router	multi_hop	1	1	0	WALK	1	0
+router	multi_hop	1	0	1	SEARCH	1	1
+router	multi_hop	1	0	0	SEARCH	0	1
+router	multi_hop	0	1	1	SEARCH	1	1
+router	multi_hop	0	1	0	SEARCH	1	1
+router	multi_hop	0	0	1	SEARCH	0	1
+router	multi_hop	0	0	0	SEARCH	0	1
+router	history	1	1	1	SEARCH	1	0
+router	history	1	1	0	SEARCH	1	0
+router	history	1	0	1	SEARCH	0	0
+router	history	1	0	0	SEARCH	0	0
+router	history	0	1	1	SEARCH	1	0
+router	history	0	1	0	SEARCH	1	0
+router	history	0	0	1	SEARCH	0	0
+router	history	0	0	0	SEARCH	0	0
+# gate: source_class audience -> allowed
+gate	open	internal	1
+gate	open	partner	1
+gate	open	public	1
+gate	internal_own	internal	1
+gate	internal_own	partner	1
+gate	internal_own	public	0
+gate	unknown	internal	1
+gate	unknown	partner	0
+gate	unknown	public	0
+# mask: intent masked -> shown
+mask	rules	1	0
+mask	rules	0	1
+mask	fact	1	0
+mask	fact	0	1
+mask	multi_hop	1	0
+mask	multi_hop	0	1
+mask	history	1	1
+mask	history	0	1
+# within: audience ceiling -> within
+within	internal	internal	1
+within	internal	partner	0
+within	internal	public	0
+within	partner	internal	1
+within	partner	partner	1
+within	partner	public	0
+within	public	internal	1
+within	public	partner	1
+within	public	public	1
