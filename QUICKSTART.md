@@ -22,6 +22,29 @@ This makes `memoryd`, `memorymcp`, `gitexport`, `brainexport` and `memorypack` i
 command below from this folder. The `index/` folder is an optional helper written in Rust; you do not need
 it (see the README).
 
+## No notes yet? Start here
+
+`examples/starter-notes/` holds eleven short Markdown notes for a made-up neighborhood tool library. One script
+exports them, starts the service on this machine, asks one question for each of Coa's three jobs, prints the answers
+with their sources and stops the service again. It needs `curl`. See the commands first, then run them:
+
+```
+./examples/try-starter-notes.sh --dry-run
+./examples/try-starter-notes.sh
+```
+
+- **Fact:** how long can a member keep a tool? You get the current note, and not the older one it replaced.
+- **Rules:** every standing rule in force, word for word.
+- **Linked notes:** when can the band saw be lent again? The answer follows links from the band saw note to the repair
+  job and the person who does it.
+
+Next, swap in your own notes: `examples/starter-notes/README.md` has the steps, and `TEMPLATE.md` beside it is a blank
+note with every field explained. When you connect your AI app (step 6), have it load only the standing rules in full
+and search for everything else: rules must always hold, while other notes cost reading space until a question needs them.
+
+**Keep a person in the loop.** Do not let an AI that reads web pages write straight into your notes folder. Every new
+note gets a person's review first.
+
 ## 1. Publish a repository
 
 ```
