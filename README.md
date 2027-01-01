@@ -21,7 +21,7 @@ use, and answers three kinds of question from one small service:
 </tr>
 </table>
 
-Recall stays inside a token budget you set, so the model reads less. A rules pack is never cut to fit.
+Recall stays inside a token budget you set, so the model reads less. A rules pack is never cut: if it is too large, the call fails and says its size.
 
 Coa runs on its own. It needs no other Conuco product, no account and no model of its own; any tool that can
 send an HTTP request or use an MCP server can ask it.
