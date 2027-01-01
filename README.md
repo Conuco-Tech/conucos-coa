@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/img/coa-banner.webp" alt="Conuco's Coa helps you dig for the right answer: a sprout above lit roots inside a white ring" width="100%"></p>
+<p align="center"><img src="docs/img/coa-banner.webp" alt="Conuco's Coa helps you dig for the right answer. A local memory layer for AI agents and tools. Beside the words, a sprout above lit roots inside a white ring." width="100%"></p>
 
 # Coa
 
@@ -9,19 +9,19 @@ use, and answers three kinds of question from one small service:
 
 | Call | What it is for | Family |
 |---|---|---|
-| `POST /v1/recall` with intent `fact` or `history` | Find the few notes that answer a question: keyword search fused with meaning search | RAG |
+| `POST /v1/recall` with intent `fact` or `history` | Find the few notes that match a question: keyword search, fused with meaning search when you connect an embedding server | RAG |
 | `POST /v1/rules` | Load the standing rules: complete and identical every time, or the part that fits a named task | CAG |
-| `POST /v1/recall` with intent `multi_hop` | Follow the links between notes to reach an answer that no single note holds | KAG |
+| `POST /v1/recall` with intent `multi_hop` | Follow the links between notes when no single note holds the answer | KAG |
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="docs/img/call-find.webp" width="220" alt="Blue roots reach many notes and one of them lights up"><br><b>Find</b><br>The few notes that match the question</td>
-<td width="33%" align="center"><img src="docs/img/call-load.webp" width="220" alt="Gold roots hold a full set of notes, all lit"><br><b>Load</b><br>The standing rules, complete every time</td>
+<td width="33%" align="center"><img src="docs/img/call-find.webp" width="220" alt="Blue roots reach many notes and one of them lights up"><br><b>Find</b><br>The few notes that match a question</td>
+<td width="33%" align="center"><img src="docs/img/call-load.webp" width="220" alt="Gold roots hold a full set of notes, all lit"><br><b>Load</b><br>The standing rules, all of them or the part for a named task</td>
 <td width="33%" align="center"><img src="docs/img/call-follow.webp" width="220" alt="A green root runs from one note to the next"><br><b>Follow</b><br>The links from one note to the next</td>
 </tr>
 </table>
 
-It returns small answers inside a token budget you set, so the model reads less.
+Recall stays inside a token budget you set, so the model reads less. A rules pack is never cut to fit.
 
 Coa runs on its own. It needs no other Conuco product, no account and no model of its own; any tool that can
 send an HTTP request or use an MCP server can ask it.
